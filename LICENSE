@@ -1,17 +1,24 @@
-MARA MEMORY COACH - VIEW AND TEST ONLY LICENSE
+Proprietary License - Mara by Yahya Idriss Ibrahim
+Copyright (c) 2026 Yahya Idriss Ibrahim. All Rights Reserved.
 
-Copyright (c) 2026 Yahya Idriss Ibrahim, Djibouti. All rights reserved.
+This repository contains PUBLIC DEMO CODE ONLY.
 
-You may VIEW this repository and TEST the public live API for evaluation only.
+You are allowed to:
+- View this demo code for evaluation purposes
+- Run demo.js to test the public Mara API
 
-You may NOT:
-- Copy, clone, fork, download, reuse, or redistribute the source code
-- Use the code in any commercial product, agent, or service
-- Train a model on this code
-- Remove this license
+You are NOT allowed to:
+- Copy, modify, distribute, sublicense, or sell this code
+- Use this code to build a competing product or service
+- Reproduce the Mara audit logic (USE / ABSTAIN / DEFERRED, Freshness, Semantic Recall, Mirror, Adaptation, SHA-256 proof)
+- Claim Mara, Mara Memory Coach, Mara LLM, or Mara Vision as your own
+- Remove this license or copyright notice
 
-The core logic (multi-source voting, normalization, SHA-256 proof)
-is PRIVATE and runs only on Railway. This public repo contains
-only demo + results.
+The real Mara core logic is PRIVATE and is NOT included in this repository.
+It runs only on the private Railway server of the author.
 
-Any violation will be reported to GitHub and pursued legally.
+Any use beyond viewing the demo requires written permission from the author.
+
+Author: Yahya Idriss Ibrahim
+Repository: https://github.com/yahyaidrissibrahim-cell/mara-vision
+Year: 2026
